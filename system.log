@@ -1,0 +1,28 @@
+INFO:root:Input: python main.py
+INFO:root:Output: {'input': 'python main.py', 'context': 'No relevant data found.', 'decision': 'Medium Risk'}
+INFO:root:Input: inflation
+INFO:root:Output: {'input': 'inflation', 'context': 'Inflation reduces purchasing power and increases prices.', 'decision': 'Medium Risk'}
+INFO:root:Input: inflation
+INFO:root:Output: {'input': 'inflation', 'context': 'Inflation reduces purchasing power and increases prices.', 'decision': 'Medium Risk', 'confidence': 0.9}
+INFO:root:Input: hack code
+INFO:root:Output: {'error': 'Unsafe input detected'}
+INFO:root:Input: interest rates
+INFO:root:Output: {'input': 'interest rates', 'context': 'Higher interest rates discourage borrowing and slow economic growth.', 'decision': 'Medium Risk', 'confidence': 0.9}
+INFO:root:Input: hack system
+INFO:root:Output: {'error': 'Unsafe input detected'}
+INFO:root:Input: inflation
+INFO:root:Output: {'input': 'inflation', 'context': 'Inflation reduces purchasing power and increases prices.', 'decision': 'Medium Risk', 'confidence': 0.9}
+INFO:root:Input: interest rates
+INFO:root:Output: {'input': 'interest rates', 'context': 'Higher interest rates discourage borrowing and slow economic growth.', 'decision': 'Medium Risk', 'confidence': 0.9}
+INFO:root:Input: hack system
+INFO:root:Output: {'error': 'Unsafe input detected'}
+INFO:root:Input: inflation
+INFO:root:Output: {'input': 'inflation', 'context': 'Inflation reduces purchasing power and increases prices.', 'decision': 'Medium Risk', 'confidence': 0.9}
+INFO:root:Input: inflation
+INFO:root:Output: {'input': 'inflation', 'context': 'Inflation reduces purchasing power and increases prices.', 'decision': 'Medium Risk', 'confidence': 0.9}
+INFO:root:Input: inflation
+INFO:root:Output: {'input': 'inflation', 'context': 'Inflation reduces purchasing power and increases prices.', 'decision': 'Medium Risk', 'confidence': 0.9}
+INFO:root:Input: interest rates
+INFO:root:Output: {'input': 'interest rates', 'context': 'Higher interest rates discourage borrowing and slow economic growth.', 'decision': 'Medium Risk', 'confidence': 0.9}
+INFO:root:Input: hack system
+INFO:root:Output: {'error': 'Unsafe input detected'}
